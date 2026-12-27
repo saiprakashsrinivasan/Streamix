@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Streamix Admin Panel</title>
+	<style>
+		body {
+			font-family: Arial, sans-serif;
+			background: #121212;
+			color: white;
+			padding: 30px;
+		}
+
+		.container {
+			max-width: 500px;
+			margin: auto;
+			background: #222;
+			padding: 25px;
+			border-radius: 12px;
+		}
+
+		input, button {
+			width: 100%;
+			padding: 12px;
+			margin: 10px 0;
+			box-sizing: border-box;
+		}
+
+		button {
+			background: #1db954;
+			color: white;
+			border: none;
+			cursor: pointer;
+			font-weight: bold;
+		}
+	</style>
+</head>
+<body>
+
+<div class="container">
+	<h1>Streamix Admin</h1>
+	<h3>Upload New Song</h3>
+
+	<form id="songForm" enctype="multipart/form-data">
+
+		<input type="text" id="songName"
+			   placeholder="Song Name" required>
+
+		<input type="text" id="artistName"
+			   placeholder="Artist Name" required>
+
+		<input type="text" id="albumName"
+			   placeholder="Album Name">
+
+		<label>Upload Cover Image</label>
+		<input type="file" id="coverImage"
+			   accept="image/*" required>
+
+		<label>Upload MP3 Song</label>
+		<input type="file" id="audioFile"
+			   accept="audio/*" required>
+
+		<button type="submit">Upload Song</button>
+
+	</form>
+
+	<p id="message"></p>
+</div>
+
+<script src="/js/admin.js"></script>
+
+</body>
+</html>

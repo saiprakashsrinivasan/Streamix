@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Log in | Streamix</title>
+  <link rel="stylesheet" href="/css/auth.css">
+</head>
+<body>
+  <main class="auth-card">
+    <a class="brand" href="/"><span class="brand-mark">♫</span> STREAMIX</a>
+    <p class="eyebrow">WELCOME BACK</p>
+    <h1>Log in to <span>your music.</span></h1>
+    <p class="muted">Pick up right where the music left you.</p>
+
+    <form id="loginForm">
+      <label for="email">Email address</label>
+      <input id="email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required>
+      <label for="password">Password</label>
+      <input id="password" name="password" type="password" placeholder="Enter your password" autocomplete="current-password" required>
+      <button class="button primary full" type="submit">Log in</button>
+      <p id="message" class="message" role="status"></p>
+    </form>
+    <p class="switch">New to Streamix? <a href="/register.html">Create an account</a></p>
+  </main>
+  <script src="/js/auth.js"></script>
+</body>
+</html>
